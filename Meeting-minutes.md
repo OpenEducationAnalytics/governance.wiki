@@ -1,5 +1,5 @@
-4/5/2024
-attendance: Jethro, JF, Gene
+## 4/5/2024
+in attendance: Jethro, JF, Gene
 
 - initial governance in OEA repo
 - Maria has agreed to be on governance board
