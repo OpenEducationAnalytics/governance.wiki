@@ -7,7 +7,7 @@ attendance: Jethro, JF, Gene
 - we should invite AWS rep to be on advisory board
 - JF is interested in building more OEA assets around Fabric
 - Jethro will reach out to Michael De LaCruz regarding Fabric and overall OEA involvement
-
+- The OEA repo has been officially transferred from https://github.com/microsoft/OpenEduAnalytics to https://github.com/OpenEducationAnalytics/OpenEduAnalytics
 
 action items:
 - Gene: draft communication email to go out to oea email list
