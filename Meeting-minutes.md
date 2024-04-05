@@ -1,5 +1,5 @@
 4/5/2024
-attendance:
+attendance: Jethro, JF, Gene
 
 - initial governance in OEA repo
 - Maria has agreed to be on governance board
@@ -14,3 +14,4 @@ action items:
 - Gene: update banner for website
 - JF: will reach out to AWS
 - Gene: will reach out to Google
+- Jethro: reach out to Michael De LaCruz
