@@ -5,3 +5,12 @@ attendance:
 - Maria has agreed to be on governance board
 - AWS is interested in having an option for use on OEA on databricks and quicksite
 - we should invite AWS rep to be on advisory board
+- JF is interested in building more OEA assets around Fabric
+- Jethro will reach out to Michael De LaCruz regarding Fabric and overall OEA involvement
+
+
+action items:
+- Gene: draft communication email to go out to oea email list
+- Gene: update banner for website
+- JF: will reach out to AWS
+- Gene: will reach out to Google
