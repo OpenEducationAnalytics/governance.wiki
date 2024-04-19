@@ -1,4 +1,4 @@
-## 4/17/2024
+## 4/19/2024
 in attendance: Jethro, JF, Gene
 
 - conf presence
