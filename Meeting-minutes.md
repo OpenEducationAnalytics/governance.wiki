@@ -15,3 +15,15 @@ action items:
 - JF: will reach out to AWS
 - Gene: will reach out to Google
 - Jethro: reach out to Michael De LaCruz
+
+
+## 4/12/2024
+in attendance: JF, Gene
+
+minutes:
+- we could send an initial email to the listed partners
+- we need to consider onboarding additional employees to be able to delegate OEA tasks
+- maybe we could structure 'challenges' for students interested in an 'intern' type of experience
+- JF reached out to AWS. Waiting for them to discuss internally. Question is whether they want to be involved with the steering committee, and whether they could provide funding.
+- we need explicit qualifying criteria for entrance into steering committee or advisory board (committment of time or of eng resources)
+- Gene reached out to Google. Will be meeting with them in a couple of weeks
