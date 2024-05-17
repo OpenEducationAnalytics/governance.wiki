@@ -1,3 +1,9 @@
+## 5/17/2024
+
+## 5/3/2024
+- JF presented at EdFi tech congress, discussed OEA
+- [New Cloud-Native Functionality Coming to the Ed-Fi Alliance Technology Suite](https://www.ed-fi.org/blog/cloud-native-ed-fi-technology/)
+
 ## 4/19/2024
 in attendance: Jethro, JF, Gene
 
